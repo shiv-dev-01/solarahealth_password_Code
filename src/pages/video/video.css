@@ -1,0 +1,125 @@
+.video-container {
+  padding: 20px;
+}
+
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(45%, 1fr));
+  gap: 20px;
+}
+
+.video-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.video-wrapper:hover {
+  transform: scale(1.05);
+}
+
+.video-thumbnail {
+  width: 75%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.video-title {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-top: 10px;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 80%;
+  max-width: 800px;
+  text-align: center;
+  position: relative;
+}
+
+.modal-content iframe {
+  width: 100%;
+  height: 400px;
+}
+
+.close-button {
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  font-size: 2rem;
+  color: black;
+  cursor: pointer;
+  font-weight: bold;
+  transition: color 0.2s ease;
+}
+
+.close-button:hover {
+  color: red;
+}
+
+/* Responsive Styles */
+@media (max-width: 1024px) {
+  .video-grid {
+    grid-template-columns: repeat(
+      auto-fit,
+      minmax(48%, 1fr)
+    ); /* 2 videos per row for tablets */
+  }
+
+  .video-thumbnail {
+    width: 85%; /* Adjust thumbnail width for tablets */
+  }
+
+  .modal-content iframe {
+    height: 320px; /* Adjust iframe height on tablets */
+  }
+}
+
+@media (max-width: 768px) {
+  .video-grid {
+    grid-template-columns: 1fr; /* 1 video per row on mobile */
+  }
+
+  .video-thumbnail {
+    width: 90%; /* Adjust thumbnail width for mobile */
+  }
+
+  .modal-content iframe {
+    height: 250px; /* Adjust iframe height on mobile */
+  }
+
+  .close-button {
+    font-size: 1.5rem; /* Reduce close button size on mobile */
+  }
+}
+
+@media (max-width: 480px) {
+  .video-title {
+    font-size: 1rem; /* Adjust video title font size for small mobile devices */
+  }
+
+  .video-thumbnail {
+    width: 95%; /* Further adjust thumbnail width on smaller screens */
+  }
+}

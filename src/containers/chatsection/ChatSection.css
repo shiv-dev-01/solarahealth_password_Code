@@ -1,0 +1,121 @@
+.chat-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 300px;
+  /* border: 1px solid #ddd; */
+  /* border-radius: 8px; */
+  padding: 10px;
+  width: 100%;
+
+  box-shadow: 0px 0px 6.2px 0px #0000001f;
+}
+
+.chat-box {
+  overflow-y: auto;
+  padding-bottom: 20px;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.chat-message {
+  max-width: 80%;
+  padding: 10px;
+  border-radius: 15px;
+  margin-bottom: 10px;
+  position: relative;
+  word-break: break-all;
+}
+
+.chat-message p {
+  margin: 0;
+  padding-bottom: 10px;
+}
+
+.chat-message .chat-time {
+  font-size: 0.8em;
+  color: #999;
+  position: absolute;
+  bottom: 5px;
+  right: 10px;
+}
+
+.chat-time {
+  font-size: 0.6em !important;
+}
+
+.chat-message.doctor {
+  background-color: #f0f0f0;
+  align-self: flex-start;
+  min-width: 140px;
+}
+
+.chat-message.user {
+  background-color: #e0ffe0;
+  align-self: flex-end;
+  min-width: 140px;
+}
+
+.chat-message.loading {
+  opacity: 0.5; /* Make loading messages semi-transparent */
+  font-style: italic; /* Italic style for sending messages */
+}
+
+.chat-image {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
+
+.chat-video {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
+
+.chat-file-link {
+  display: inline-block;
+  margin-top: 10px;
+  text-decoration: none;
+  color: #007bff;
+  font-weight: bold;
+}
+
+.chat-file-link:hover {
+  text-decoration: underline;
+}
+
+.loading-indicator {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.loading-indicator p {
+  font-size: 14px;
+  color: #888;
+}
+
+.loader-chat {
+  border: 4px solid rgba(0, 0, 0, 0.1);
+  border-left-color: #4caf50;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}

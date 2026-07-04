@@ -1,0 +1,52 @@
+.success-wrapper {
+  background: #fff;
+  /* background: -webkit-linear-gradient(to right, #f6e336, #afa9a9);
+  background: linear-gradient(to right, #f6e336, #afa9a9); */
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  height: 100vh;
+  padding: 2rem;
+}
+
+.success-wrapper h1 {
+  font-size: 10rem;
+  font-weight: 700;
+}
+
+.success-wrapper h3 {
+  text-transform: none;
+  margin-bottom: 2.9rem;
+  font-size: 2rem;
+  text-align: center;
+  color: black;
+  display: flex;
+  justify-content: center;
+}
+
+.product-button {
+  padding: 1rem 2rem;
+  background: #ffd800;
+  color: black;
+  border: none;
+  border-radius: 50px;
+  text-decoration: none;
+  font-size: 1.2rem;
+  transition: background 0.3s ease-in-out;
+}
+
+.product-button:hover {
+  background: #ffd800;
+}
+
+@media screen and (max-width: 720px) {
+  .success-wrapper h1 {
+    font-size: 4rem;
+  }
+
+  .thank-you-message {
+    font-size: 1rem;
+  }
+}

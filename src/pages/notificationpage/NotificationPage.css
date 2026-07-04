@@ -1,0 +1,50 @@
+.notification_main_wrapp {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.single_notification_wrapp {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+  border-bottom: 1px solid #00000078;
+  padding: 10px;
+}
+
+.notification_img_wrapp > img {
+  width: 80%;
+  height: 80%;
+  object-fit: contain;
+}
+
+.notification_img_wrapp {
+  width: 40px;
+  height: 40px;
+  background: #ffd80099;
+  padding: 6px;
+  border-radius: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.notification_text_wrapp > h4 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--clr-black-blue);
+}
+
+.notification_text_wrapp > p {
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--clr-gray);
+}
+
+.notification_text_wrapp {
+  width: 80%;
+  display: flex;
+  flex-direction: column;
+}

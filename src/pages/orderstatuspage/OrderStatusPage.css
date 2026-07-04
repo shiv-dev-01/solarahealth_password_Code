@@ -1,0 +1,183 @@
+.orders-container {
+  padding: 1.5rem 0rem;
+  background-color: #000;
+  color: #fff;
+  /* min-height: 100vh; */
+  width: 90%;
+  border-radius: 12px;
+  box-shadow: 1px 1px 1px 0px #10193466;
+}
+
+.orders-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding: 10px 2rem;
+}
+
+.orders-table-title {
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 18px;
+  text-align: left;
+  color: var(--clr-white);
+}
+
+.header-controls {
+  display: flex;
+  gap: 10px;
+}
+
+.header-controls > select {
+  background: #0b0b0b;
+  border: 0.6px solid #0e0e0e;
+  padding: 10px 20px;
+  /* padding: 14px; */
+  border-radius: 4px;
+
+  color: #aeb9e1;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 10px;
+  text-align: left;
+  min-width: 120px;
+
+  font-size: 14px;
+}
+
+.create-order-button {
+  background-color: #ffc107;
+  color: #000;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 4px;
+
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 10px;
+  text-align: left;
+  min-width: 120px;
+  font-size: 14px;
+}
+
+.orders-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.orders-table th,
+.orders-table td {
+  padding: 10px 2rem;
+  text-align: left;
+}
+
+.orders-table thead {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--clr-white);
+}
+
+.orders-table tbody {
+  font-size: 14px;
+  font-weight: 300;
+  color: var(--clr-white);
+}
+
+.orders-table th {
+  /* background: #0b0b0b; */
+  padding: 10px 2rem;
+}
+
+.orders-table tbody tr.even {
+  /* background-color: #1a1a1a; */
+  /* margin: 10px 2rem; */
+  background: #0b0b0b;
+}
+
+.orders-table tbody tr.odd {
+  /* margin: 10px 2rem; */
+}
+
+.status {
+  padding: 5px 10px;
+  border-radius: 4px;
+  color: #fff;
+
+  font-size: 10px;
+  font-weight: 500;
+  line-height: 14px;
+  text-align: left;
+}
+
+.status.delivered {
+  background: #05c16833;
+  border: 0.6px solid #05c16833;
+  color: #14ca74;
+}
+
+.status.canceled {
+  background: #ff5a6533;
+  border: 0.6px solid #ff5a6533;
+  color: #ff5a65;
+}
+
+.status.pending {
+  background: #ffb01633;
+  border: 0.6px solid #ffb01633;
+  color: #fdb52a;
+}
+
+.edit-button,
+.delete-button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #fff;
+  font-size: 18px;
+}
+
+.edit-button {
+  margin-right: 5px;
+}
+
+.orders-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  box-shadow: inset 0 -1px 0 0 rgba(255, 255, 255, 0.1);
+  -webkit-overflow-scrolling: touch; /* Adds smooth scrolling for mobile */
+}
+
+.orders-table {
+  width: 100%; /* Ensure the table spans full width */
+  border-collapse: collapse;
+}
+
+@media (max-width: 768px) {
+  .orders-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .header-controls {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .orders-table th,
+  .orders-table td {
+    padding: 5px 2rem;
+    font-size: 14px;
+    min-width: 140px;
+  }
+
+  .create -order-button {
+    width: 100%;
+    text-align: center;
+  }
+
+  .orders-container {
+    width: 100%;
+  }
+}

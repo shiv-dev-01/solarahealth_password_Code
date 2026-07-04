@@ -1,0 +1,98 @@
+.form_step_count_wrapp {
+  margin-bottom: 2rem;
+  display: flex;
+  align-items: baseline;
+}
+
+.form_step_count_wrapp > h2 {
+  font-size: 60px;
+  font-weight: 400;
+  line-height: 72.61px;
+  text-align: left;
+  color: var(--clr-black);
+  margin-right: 10px;
+}
+
+.form_step_count_wrapp > p {
+  font-size: 19.73px;
+  font-weight: 400;
+  line-height: 23.87px;
+  text-align: left;
+  color: var(--clr-black);
+}
+
+.form_contry_sec_wrapp {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  margin: 1rem 0px;
+  min-width: 250px;
+}
+
+.form_contry_sec_wrapp:active {
+  border-color: var(--clr-black);
+}
+
+.form_contry_sec_wrapp > p {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 19.36px;
+  text-align: left;
+  color: var(--clr-black);
+  margin-bottom: 10px;
+}
+
+.form_contry_select_box {
+  width: 40%;
+  border-radius: 8px;
+  padding: 1rem;
+  min-width: 320px;
+
+  border: 1px solid #f4f4f5;
+
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 16.94px;
+  text-align: left;
+
+  appearance: none; /* Removes native styling on Safari */
+  -webkit-appearance: none; /* Extra for Webkit (Safari) */
+}
+
+.form_btns_wrapp {
+  min-width: 320px;
+  width: 40%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  /* flex-wrap: wrap; */
+}
+
+/* step-3 styles */
+
+.form_s3_terms_wrapp {
+  width: 100%;
+  max-width: 60vw;
+  display: flex;
+  gap: 0.5rem;
+  align-items: baseline;
+}
+
+.form_s3_terms_accept_box {
+}
+
+.form_s3_terms_wrapp > p {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 27.2px;
+  text-align: left;
+  color: var(--clr-black-blue);
+}
+
+@media (max-width: 900px) {
+  .form_contry_sec_wrapp {
+    width: 100% !important;
+  }
+}

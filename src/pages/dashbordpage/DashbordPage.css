@@ -1,0 +1,138 @@
+/* Modal wrapper */
+.user_modal_wrapp {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0.5); /* Semi-transparent background */
+  z-index: 1000; /* Ensure it overlays everything */
+  overflow: hidden; /* Prevent scroll on modal open */
+  overflow-y: scroll;
+}
+
+.dashbord_base_wrapp {
+  /* border: 1px solid red; */
+  width: 100%;
+  height: 100%;
+  box-shadow: 0px 0px 9.84px 0px #0000001f;
+  background: #ffffff;
+
+  margin-top: 10px;
+  padding: 5%;
+}
+
+.dashbord_hello_icon {
+  font-size: 40px;
+}
+
+.dashbord_base_wrapp > h1 {
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 54px;
+  text-align: left;
+  color: var(--clr-black-blue);
+}
+
+/* Modal content */
+.user_modal_wrapp_inner {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1); /* Add box shadow for depth */
+  width: 100%;
+  /* max-width: 600px; */
+  position: relative;
+  height: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin: 2rem 0px;
+}
+
+/* Ensure consistent styles for all inputs and selects */
+.user_modal_wrapp_inner input,
+.user_modal_wrapp_inner select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  margin-bottom: 20px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 16px;
+  font-family: inherit;
+  outline: none;
+}
+
+.user_modal_wrapp_inner input:focus,
+.user_modal_wrapp_inner select:focus {
+  border-color: #007bff; /* Highlight input on focus */
+}
+
+/* Button styling */
+.user_modal_wrapp_inner .btn {
+  background-color: var(--clr-main);
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 5px;
+  width: 100%;
+  font-size: 16px;
+}
+
+.user_modal_wrapp_inner .btn:hover {
+  background-color: var(--clr-main);
+}
+
+/* For Safari to hide the arrow on date input */
+input[type="date"] {
+  -webkit-appearance: none;
+  -moz-appearance: textfield; /* To target Firefox */
+  appearance: none;
+  position: relative;
+  padding: 10px;
+  background: transparent;
+  border: 1px solid #ccc;
+}
+
+/* Remove background image (arrow) */
+input[type="date"]::-webkit-calendar-picker-indicator {
+  display: none;
+}
+
+/* Hide the default arrow in Safari */
+input[type="file"] {
+  -webkit-appearance: none;
+  -moz-appearance: textfield; /* To target Firefox */
+  appearance: none;
+  position: relative;
+  padding: 10px;
+  background: transparent;
+  border: 1px solid #ccc;
+}
+
+.form_contry_sec_wrapp {
+  width: 48%;
+}
+
+/* Make the modal responsive */
+@media (max-width: 768px) {
+  .user_modal_wrapp_inner {
+    width: 95%;
+    margin: 10px auto;
+    flex-direction: column;
+  }
+
+  .form_contry_sec_wrapp {
+    width: 100%;
+  }
+}
+
+/* @media (max-width: 480px) {
+  .user_modal_wrapp_inner {
+    width: 95%;
+  }
+} */

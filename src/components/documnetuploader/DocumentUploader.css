@@ -1,0 +1,78 @@
+.document-uploader {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin: 20px;
+}
+
+.document-uploader > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.document-uploader > div > select {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  width: 70%;
+}
+
+.document-uploader > div > label {
+  display: inline-block;
+  padding: 10px;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.document_uploader_chose_btn {
+  background-color: #ffda00;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 20px;
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 28%;
+  min-width: 100px;
+
+  font-size: 12px;
+}
+
+.document_uploader_chose_btn > input[type="file"] {
+  display: none; /* Hide the file input */
+}
+
+.document-uploader > div > button {
+  background-color: #ffda00;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+.document-uploader > div > button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.error {
+  color: red;
+  margin-left: 10px;
+}
+
+.file-preview {
+  margin-top: 20px;
+  max-width: 90%;
+  max-height: 200px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
